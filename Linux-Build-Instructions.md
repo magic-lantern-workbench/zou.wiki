@@ -2,15 +2,16 @@ This page provides information on how to build and install the API component of 
 
 # Docker Usage
 
+## Quickstart
+
+Don't bother with this container construction!!!
+
 `````
 docker run -d -p 80:80 --name cgwire cgwire/cgwire
 `````
 
-You can access the Kitsu API, through _http://localhost/api_ and access the Kitsu web UI at _http://localhost_.
+Your database location using this command is completely different from a standard multi-container setup. This specific image is the all-in-one testing image. Inside this single container, CGWire bundles the Kitsu frontend, the Zou API, and an embedded PostgreSQL database altogether. Stopping the container will remove the embedded PostgreSQL database. This approach is only useful to get an overview of CGWire's capabilities.
 
-The credentials are:
+## Production Ready Docker Container
 
-`````
-login: admin@example.com
-password: mysecretpassword
-`````
+TBD
