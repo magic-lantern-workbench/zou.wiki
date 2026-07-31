@@ -14,4 +14,4 @@ Your database location using this command is completely different from a standar
 
 ## Production Ready Docker Container
 
-TBD
+Instructions for setting up Zou for Kitsu may be found at [Kitsu Developer](https://dev.kitsu.cloud/) documentation web site.
