@@ -165,7 +165,7 @@ INDEXER_KEY=meilimasterkey DB_DATABASE=zoutest zou reset-search index
 
 In the CLI of the hosting, the PostgreSQL DB executes the following:
 
-> ![Note]
+>[!Note]
 > If Docker, connect with: docker exec -it postgres bash
 
 `````
