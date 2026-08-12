@@ -4,6 +4,11 @@ The Kitsu API, Zou, allows you to store and manage the data of your animation/VF
 
 # Development
 
+## Linux Build
+
+Use the [Linux Build Instructions](https://github.com/magic-lantern-workbench/zou/wiki/Linux-Build-Instructions) to build Zou from
+scratch.
+
 ## Magic Lantern Workbench Docker Support
 
 Use the [mlw-zou-docker](https://github.com/magic-lantern-workbench/mlw-zou-docker) project to bring up the Kitsu API, Zou, for the
