@@ -2,7 +2,12 @@ This page provides information on how to build and install the API component of 
 
 # Docker Usage
 
-## Quickstart
+## Magic Lantern Workbench (preferred)
+
+The preferred way to bring up Zou is to use the Magic Lantern Workbench Docker Compose method. See [mlw-zou-docker](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki) instructions.
+
+
+## CGWire Quickstart
 
 Don't bother with this container construction!!!
 
